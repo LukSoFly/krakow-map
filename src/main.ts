@@ -1,4 +1,8 @@
 import * as maplibregl from 'maplibre-gl';
+// Worker MapLibre jako osobny plik emitowany przez Vite (z poprawnym base).
+// Bez tego build produkcyjny szuka ./maplibre-gl-worker.mjs obok bundla → 404
+// („Worker failed to load") i mapa nie rysuje danych. Dev działa i bez tego.
+import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import './styles.css';
 import tokens from '../style/tokens.json';
@@ -7,6 +11,8 @@ import { loadData, type LoadedData } from './data';
 import { buildBaseStyle, addOverlayLayers } from './style';
 import { addMarkerImages } from './markers';
 import { initUI } from './ui';
+
+maplibregl.setWorkerUrl(maplibreWorkerUrl);
 
 const map_center: [number, number] = tokens.map.center as [number, number];
 
