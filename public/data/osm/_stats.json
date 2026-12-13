@@ -1,0 +1,28 @@
+{
+  "generated": "2026-12-12T20:39:52.138Z",
+  "counts": {
+    "buildings": 1932,
+    "roads": 2972,
+    "water": 8,
+    "green": 1046,
+    "squares": 20,
+    "pois": 1785,
+    "landmarks": 13
+  },
+  "poi_by_category": {
+    "sklep": 502,
+    "restauracja": 422,
+    "zabytek": 311,
+    "bar": 161,
+    "kawiarnia": 135,
+    "hotel": 68,
+    "muzeum": 39,
+    "kościół": 34,
+    "galeria": 27,
+    "sztuka": 26,
+    "atrakcja": 22,
+    "księgarnia": 20,
+    "lody": 15,
+    "synagoga": 3
+  }
+}

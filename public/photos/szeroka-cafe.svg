@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#EFEDE6"/>
+  <rect x="0" y="0" width="400" height="150" fill="#E7E3D9"/>
+  <!-- pierzeja -->
+  <rect x="24" y="48" width="150" height="150" fill="#E2DED4" stroke="#3A3936" stroke-width="2"/>
+  <rect x="190" y="30" width="186" height="168" fill="#DCCB9E" stroke="#3A3936" stroke-width="2"/>
+  <!-- okna -->
+  <g fill="#9A9C9E">
+    <rect x="44" y="70" width="40" height="52"/><rect x="112" y="70" width="40" height="52"/>
+    <rect x="214" y="58" width="44" height="56"/><rect x="308" y="58" width="44" height="56"/>
+  </g>
+  <!-- markiza cynobrowa -->
+  <path d="M24 150 L174 150 L162 182 L36 182 Z" fill="#E0533A"/>
+  <path d="M190 150 L376 150 L364 184 L202 184 Z" fill="#E0533A" opacity="0.85"/>
+  <!-- bruk / stoliki -->
+  <rect x="0" y="198" width="400" height="102" fill="#EAE6DD"/>
+  <circle cx="110" cy="246" r="20" fill="#E2DED4" stroke="#3A3936" stroke-width="2"/>
+  <circle cx="110" cy="246" r="3" fill="#151515"/>
+  <rect x="104" y="246" width="12" height="40" fill="#3A3936"/>
+  <circle cx="280" cy="252" r="20" fill="#E2DED4" stroke="#3A3936" stroke-width="2"/>
+  <circle cx="280" cy="252" r="3" fill="#151515"/>
+  <rect x="274" y="252" width="12" height="36" fill="#3A3936"/>
+</svg>

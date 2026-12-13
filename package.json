@@ -1,0 +1,24 @@
+{
+  "name": "krakow-map",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Minimalistyczna mapa moich miejsc w Krakowie (Stare Miasto + Kazimierz)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "fetch-osm": "node scripts/fetch-osm.mjs",
+    "build-glyphs": "node scripts/build-glyphs.mjs"
+  },
+  "dependencies": {
+    "maplibre-gl": "^6.20.0"
+  },
+  "devDependencies": {
+    "@turf/turf": "^7.5.1",
+    "fontnik": "^0.7.7",
+    "osmtogeojson": "^3.0.0-beta.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}

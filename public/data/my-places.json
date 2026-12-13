@@ -1,0 +1,51 @@
+{
+  "$opis": "TWOJE miejsca. Dodanie miejsca = dopisanie obiektu tutaj + commit. Nie trzeba znać kodu.",
+  "$pola": {
+    "osm_id": "ID z OpenStreetMap, np. 'node/123' albo 'way/456'. Znajdziesz je w data/osm/pois.geojson (pole osm_id). Jeśli miejsca nie ma w OSM, pomiń osm_id i podaj lon/lat.",
+    "lon_lat": "Alternatywa dla osm_id: 'lon' i 'lat' (stopnie dziesiętne).",
+    "status": "'odwiedzone' albo 'do odwiedzenia'",
+    "ocena": "liczba 1–10 (tylko dla odwiedzonych)",
+    "data_wizyty": "RRRR-MM-DD",
+    "notatka": "dowolny tekst",
+    "tagi": "lista słów, np. ['kawa','śniadanie']",
+    "foto": "nazwa pliku w public/photos/, np. 'node_123.jpg' albo '.svg' (opcjonalnie). Pokazuje się jako miniatura na pinezce i w karcie."
+  },
+  "miejsca": [
+    {
+      "osm_id": null,
+      "lon": 19.94470,
+      "lat": 50.05130,
+      "nazwa": "Przykład — kawiarnia na Szerokiej",
+      "status": "odwiedzone",
+      "ocena": 8,
+      "data_wizyty": "2026-05-12",
+      "notatka": "Dobra kawa, cicho rano. To wpis przykładowy — podmień na swój.",
+      "tagi": ["kawa", "śniadanie"],
+      "foto": "szeroka-cafe.svg"
+    },
+    {
+      "osm_id": null,
+      "lon": 19.93720,
+      "lat": 50.06170,
+      "nazwa": "Przykład — widok na Rynek",
+      "status": "odwiedzone",
+      "ocena": 9,
+      "data_wizyty": "2026-06-01",
+      "notatka": "Sukiennice i wieża Mariacka. Wpis przykładowy — pokazuje większą pinezkę (wyższa ocena).",
+      "tagi": ["spacer", "widok"],
+      "foto": "rynek-vista.svg"
+    },
+    {
+      "osm_id": null,
+      "lon": 19.93790,
+      "lat": 50.06150,
+      "nazwa": "Przykład — miejsce do odwiedzenia przy Rynku",
+      "status": "do odwiedzenia",
+      "ocena": null,
+      "data_wizyty": null,
+      "notatka": "Polecane, jeszcze nie byłem.",
+      "tagi": [],
+      "foto": null
+    }
+  ]
+}

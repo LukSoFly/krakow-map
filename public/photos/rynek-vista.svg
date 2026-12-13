@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#EFEDE6"/>
+  <!-- plac / bruk -->
+  <rect x="0" y="150" width="400" height="150" fill="#EAE6DD"/>
+  <!-- Sukiennice (bryła) -->
+  <rect x="60" y="92" width="280" height="80" fill="#DCCB9E" stroke="#3A3936" stroke-width="2"/>
+  <path d="M60 92 L200 56 L340 92 Z" fill="#E2DED4" stroke="#3A3936" stroke-width="2"/>
+  <g fill="#9A9C9E">
+    <rect x="86" y="112" width="26" height="44"/><rect x="134" y="112" width="26" height="44"/>
+    <rect x="182" y="112" width="26" height="44"/><rect x="230" y="112" width="26" height="44"/>
+    <rect x="278" y="112" width="26" height="44"/>
+  </g>
+  <!-- wieża Mariacka w tle -->
+  <rect x="300" y="24" width="30" height="80" fill="#E2DED4" stroke="#3A3936" stroke-width="2"/>
+  <path d="M300 24 L315 2 L330 24 Z" fill="#E0533A"/>
+  <!-- gołębie / akcent -->
+  <circle cx="120" cy="214" r="4" fill="#151515"/>
+  <circle cx="150" cy="226" r="4" fill="#151515"/>
+  <circle cx="250" cy="220" r="4" fill="#151515"/>
+</svg>

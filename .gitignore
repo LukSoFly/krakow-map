@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.vite/
+.cache/
+
+
+_preview.svg
+scripts/_*.mjs
+public/fonts/_src/
